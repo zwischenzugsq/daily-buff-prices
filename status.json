@@ -1,17 +1,17 @@
 {
-  "startedAt": "2026-11-30T13:43:35.121873+00:00",
+  "startedAt": "2026-12-07T13:29:41.902695+00:00",
   "sources": {
     "ekalathi": {
       "status": "partial",
-      "updatedProducts": 26,
-      "heldProducts": 295,
+      "updatedProducts": 29,
+      "heldProducts": 292,
       "error": null
     },
     "alphamega": {
-      "status": "failed",
-      "updatedProducts": 0,
-      "heldProducts": 3,
-      "error": "HTTPError"
+      "status": "partial",
+      "updatedProducts": 393,
+      "heldProducts": 4,
+      "error": null
     },
     "metro": {
       "status": "partial",
@@ -157,7 +157,13 @@
     {
       "source": "ekalathi",
       "productId": "534",
-      "shopId": "ekalathi:615",
+      "shopId": "ekalathi:614",
+      "reason": "Large price change needs review"
+    },
+    {
+      "source": "ekalathi",
+      "productId": "534",
+      "shopId": "ekalathi:616",
       "reason": "Large price change needs review"
     },
     {
@@ -193,13 +199,13 @@
     {
       "source": "ekalathi",
       "productId": "534",
-      "shopId": "ekalathi:614",
+      "shopId": "ekalathi:613",
       "reason": "Large price change needs review"
     },
     {
       "source": "ekalathi",
       "productId": "534",
-      "shopId": "ekalathi:613",
+      "shopId": "ekalathi:615",
       "reason": "Large price change needs review"
     },
     {
@@ -1205,6 +1211,17 @@
     },
     {
       "source": "ekalathi",
+      "productId": "247",
+      "shopId": "ekalathi:774",
+      "reason": "Branch identity/address changed"
+    },
+    {
+      "source": "ekalathi",
+      "productId": "247",
+      "reason": "Product held: changed branch, price anomaly or >20% coverage loss"
+    },
+    {
+      "source": "ekalathi",
       "productId": "1184",
       "shopId": "ekalathi:774",
       "reason": "Branch identity/address changed"
@@ -2079,17 +2096,6 @@
     },
     {
       "source": "ekalathi",
-      "productId": "1648",
-      "shopId": "ekalathi:774",
-      "reason": "Branch identity/address changed"
-    },
-    {
-      "source": "ekalathi",
-      "productId": "1648",
-      "reason": "Product held: changed branch, price anomaly or >20% coverage loss"
-    },
-    {
-      "source": "ekalathi",
       "productId": "1650",
       "shopId": "ekalathi:774",
       "reason": "Branch identity/address changed"
@@ -2130,17 +2136,6 @@
     {
       "source": "ekalathi",
       "productId": "542",
-      "reason": "Product held: changed branch, price anomaly or >20% coverage loss"
-    },
-    {
-      "source": "ekalathi",
-      "productId": "1563",
-      "shopId": "ekalathi:774",
-      "reason": "Branch identity/address changed"
-    },
-    {
-      "source": "ekalathi",
-      "productId": "1563",
       "reason": "Product held: changed branch, price anomaly or >20% coverage loss"
     },
     {
@@ -2781,24 +2776,24 @@
     },
     {
       "source": "ekalathi",
-      "productId": "2321",
+      "productId": "3719",
       "shopId": "ekalathi:774",
       "reason": "Branch identity/address changed"
     },
     {
       "source": "ekalathi",
-      "productId": "2321",
+      "productId": "3719",
       "reason": "Product held: changed branch, price anomaly or >20% coverage loss"
     },
     {
       "source": "ekalathi",
-      "productId": "3728",
+      "productId": "2321",
       "shopId": "ekalathi:774",
       "reason": "Branch identity/address changed"
     },
     {
       "source": "ekalathi",
-      "productId": "3728",
+      "productId": "2321",
       "reason": "Product held: changed branch, price anomaly or >20% coverage loss"
     },
     {
@@ -2896,17 +2891,6 @@
     },
     {
       "source": "ekalathi",
-      "productId": "1956",
-      "shopId": "ekalathi:774",
-      "reason": "Branch identity/address changed"
-    },
-    {
-      "source": "ekalathi",
-      "productId": "1956",
-      "reason": "Product held: changed branch, price anomaly or >20% coverage loss"
-    },
-    {
-      "source": "ekalathi",
       "productId": "1958",
       "shopId": "ekalathi:774",
       "reason": "Branch identity/address changed"
@@ -3013,6 +2997,17 @@
     {
       "source": "ekalathi",
       "productId": "196",
+      "reason": "Product held: changed branch, price anomaly or >20% coverage loss"
+    },
+    {
+      "source": "ekalathi",
+      "productId": "1600",
+      "shopId": "ekalathi:774",
+      "reason": "Branch identity/address changed"
+    },
+    {
+      "source": "ekalathi",
+      "productId": "1600",
       "reason": "Product held: changed branch, price anomaly or >20% coverage loss"
     },
     {
@@ -3076,17 +3071,6 @@
     },
     {
       "source": "ekalathi",
-      "productId": "1933",
-      "shopId": "ekalathi:774",
-      "reason": "Branch identity/address changed"
-    },
-    {
-      "source": "ekalathi",
-      "productId": "1933",
-      "reason": "Product held: changed branch, price anomaly or >20% coverage loss"
-    },
-    {
-      "source": "ekalathi",
       "productId": "1378",
       "shopId": "ekalathi:774",
       "reason": "Branch identity/address changed"
@@ -3109,6 +3093,17 @@
     },
     {
       "source": "ekalathi",
+      "productId": "3794",
+      "shopId": "ekalathi:774",
+      "reason": "Branch identity/address changed"
+    },
+    {
+      "source": "ekalathi",
+      "productId": "3794",
+      "reason": "Product held: changed branch, price anomaly or >20% coverage loss"
+    },
+    {
+      "source": "ekalathi",
       "productId": "2280",
       "shopId": "ekalathi:774",
       "reason": "Branch identity/address changed"
@@ -3127,17 +3122,6 @@
     {
       "source": "ekalathi",
       "productId": "3810",
-      "reason": "Product held: changed branch, price anomaly or >20% coverage loss"
-    },
-    {
-      "source": "ekalathi",
-      "productId": "3809",
-      "shopId": "ekalathi:774",
-      "reason": "Branch identity/address changed"
-    },
-    {
-      "source": "ekalathi",
-      "productId": "3809",
       "reason": "Product held: changed branch, price anomaly or >20% coverage loss"
     },
     {
@@ -3175,17 +3159,6 @@
     },
     {
       "source": "ekalathi",
-      "productId": "3805",
-      "shopId": "ekalathi:774",
-      "reason": "Branch identity/address changed"
-    },
-    {
-      "source": "ekalathi",
-      "productId": "3805",
-      "reason": "Product held: changed branch, price anomaly or >20% coverage loss"
-    },
-    {
-      "source": "ekalathi",
       "productId": "3806",
       "shopId": "ekalathi:774",
       "reason": "Branch identity/address changed"
@@ -3216,6 +3189,12 @@
       "source": "ekalathi",
       "productId": "3788",
       "reason": "Product held: changed branch, price anomaly or >20% coverage loss"
+    },
+    {
+      "source": "ekalathi",
+      "productId": "3800",
+      "shopId": "ekalathi:774",
+      "reason": "Branch identity/address changed"
     },
     {
       "source": "ekalathi",
@@ -3268,6 +3247,11 @@
     {
       "source": "alphamega",
       "productId": "806705",
+      "reason": "Product name, barcode or pack changed"
+    },
+    {
+      "source": "alphamega",
+      "productId": "828434",
       "reason": "Product name, barcode or pack changed"
     },
     {
@@ -3391,7 +3375,7 @@
       "reason": "Offer absent or identity/unit changed"
     }
   ],
-  "finishedAt": "2026-11-30T13:59:47.342248+00:00",
-  "requests": 325,
-  "sha256": "e5b27de7187cc17c2ddefc6c3c89030b252cde2eabc4d4ae9636095a4bb730f0"
+  "finishedAt": "2026-12-07T13:51:07.726929+00:00",
+  "requests": 327,
+  "sha256": "e7883ed7d09ea694b043380c9a82cd52a51c989652a21171eeffa6193207ef1b"
 }
