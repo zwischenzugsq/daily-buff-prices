@@ -49,6 +49,36 @@ class RefreshTests(unittest.TestCase):
     def test_changed_address_holds_entire_product_without_redating(self):
         book,cat,branches=self.make_kalathi();old=copy.deepcopy(book);branches['content'][0]['postalAddress']='Different place'
         r.refresh_kalathi(Fake(cat,branches),book,report());self.assertEqual(book,old)
+    def test_reviewed_metro_774_alias_is_exact(self):
+        shop=next(s for s in SEED['shops'] if s['id']=='ekalathi:774')
+        row={'id':774,'name':'METRO Supermarket Αγίας Φυλάξεως','companyName':'METRO',
+             'postalAddress':'Αγίας Φυλάξεως 248, 3082 Λεμεσός'}
+        self.assertTrue(r.same_branch(shop,row))
+        self.assertTrue(r.same_branch(shop,dict(row,name=shop['name'])))
+        for field,value in [('id',775),('name',row['name']+' Annex'),('companyName','Other'),
+                            ('postalAddress',None),('postalAddress','Different place')]:
+            with self.subTest(field=field):
+                self.assertFalse(r.same_branch(shop,dict(row,**{field:value})))
+        self.assertFalse(r.same_branch(dict(shop,id='ekalathi:775'),dict(row,id=775)))
+        self.assertFalse(r.same_branch(dict(shop,address='New place'),dict(row,postalAddress='New place')))
+        self.assertFalse(r.same_branch(dict(shop,name='Other name'),row))
+    def test_metro_alias_preserves_reviewed_identity_and_price_holds(self):
+        book,cat,branches=self.make_kalathi()
+        shop=next(s for s in book['shops'] if s['id']=='ekalathi:774')
+        branches['content']=[{'id':774,'name':'METRO Supermarket Αγίας Φυλάξεως',
+                              'companyName':'METRO','postalAddress':shop['address'],'retailerProductPrice':2.1}]
+        branches['totalElements']=1
+        book['products'][0]['prices']=[[shop['id'],2.0]]
+        expected=copy.deepcopy(book['shops'])
+        stats=report()
+        r.refresh_kalathi(Fake(cat,branches),book,stats)
+        self.assertEqual(stats['updated'],1)
+        self.assertEqual(book['shops'],expected)
+        self.assertEqual(book['products'][0]['prices'],[[shop['id'],2.1]])
+        old=copy.deepcopy(book)
+        branches['content'][0]['retailerProductPrice']=10
+        r.refresh_kalathi(Fake(cat,branches),book,report())
+        self.assertEqual(book,old)
     def test_incomplete_or_duplicate_page_rejected(self):
         for kind in ('truncated','duplicate'):
             book,cat,branches=self.make_kalathi()

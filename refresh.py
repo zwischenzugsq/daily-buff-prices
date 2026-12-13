@@ -85,6 +85,20 @@ def checked_price(value, previous):
     if previous is not None and not .5<=value/previous<=2:raise ValueError('Large price change needs review')
     return round(value,2)
 
+def same_branch(shop,row):
+    if shop['id']!='ekalathi:'+str(row['id']) or retailer(row.get('companyName'))!=shop['retailer']:
+        return False
+    if clean(row.get('postalAddress'))!=clean(shop.get('address')):
+        return False
+    if clean(row['name'])==clean(shop['name']):
+        return True
+    # Public branch 774 added "Supermarket" to its name (verified 2026-12-13).
+    # Keep the reviewed name in the feed and reject every other rename.
+    return (shop['id']=='ekalathi:774' and shop['retailer']=='METRO'
+            and clean(shop.get('address'))=='Αγίας Φυλάξεως 248, 3082 Λεμεσός'
+            and clean(shop['name'])=='METRO Αγίας Φυλάξεως'
+            and clean(row['name'])=='METRO Supermarket Αγίας Φυλάξεως')
+
 def refresh_kalathi(fetch, book, report):
     catalogue=fetch.get(CATALOGUE)
     rows=catalogue['content']
@@ -106,7 +120,7 @@ def refresh_kalathi(fetch, book, report):
             sid='ekalathi:'+str(row['id']); shop=shops.get(sid)
             if not shop:
                 report['newBranches'].add(sid);continue
-            if retailer(row.get('companyName'))!=shop['retailer'] or clean(row['name'])!=clean(shop['name']) or clean(row.get('postalAddress'))!=clean(shop.get('address')):
+            if not same_branch(shop,row):
                 bad=True;report['held'].append({'source':'ekalathi','productId':pid,'shopId':sid,'reason':'Branch identity/address changed'});continue
             price=row.get('retailerProductPrice')
             if price is None or price==0:continue
