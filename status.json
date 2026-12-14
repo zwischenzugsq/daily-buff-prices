@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-13T15:06:47.656335+00:00",
+  "startedAt": "2026-12-14T19:19:09.052359+00:00",
   "sources": {
     "ekalathi": {
       "status": "partial",
@@ -25,7 +25,7 @@
     {
       "source": "ekalathi",
       "productId": "534",
-      "shopId": "ekalathi:613",
+      "shopId": "ekalathi:614",
       "reason": "Large price change needs review"
     },
     {
@@ -67,7 +67,7 @@
     {
       "source": "ekalathi",
       "productId": "534",
-      "shopId": "ekalathi:614",
+      "shopId": "ekalathi:613",
       "reason": "Large price change needs review"
     },
     {
@@ -258,7 +258,7 @@
       "reason": "Offer absent or identity/unit changed"
     }
   ],
-  "finishedAt": "2026-12-13T15:19:00.228057+00:00",
+  "finishedAt": "2026-12-14T19:31:21.628631+00:00",
   "requests": 327,
-  "sha256": "c6caaafeabac5f34f3f734d49ca88907c1f310eec501bbb50ddd05c67901f78e"
+  "sha256": "945d622bcea62ae1721f1f3a75fa67030c21a3fbe083052e29f0db65df1f7c53"
 }
